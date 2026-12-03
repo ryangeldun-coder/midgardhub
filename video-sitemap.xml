@@ -107,6 +107,19 @@
     </video:video>
   </url>
   <url>
+    <loc>https://midgardhub.com/wow-forever/priest/disc-priest-healing-blackrock-depths</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iQz1-lwn3LU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Disc Priest Healing in Blackrock Depths in WoW Forever (Full BRD Run)</video:title>
+      <video:description>Disc Priest healing in Blackrock Depths (BRD) in World of Warcraft: Forever (WoW Forever): Ryan Geldun heals a full Blackrock Depths run live as a level 52 Discipline Priest, from the Detention Block to Emperor Dagran Thaurissan. The group wipes once on a chain pull before Bael'Gar, almost wipes again when the tank goes out of line of sight, and finishes the Marshal Windsor quest chain for the Onyxia attunement in the same run. Ryan says what he casts, on whom and why: Power Word: Shield, Penance, Renew, Flash Heal, Fade and Power Infusion. The run took about 3 hours and is cut down to 14 minutes of key healing moments, with on-screen notes. Recorded in November 2026.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iQz1-lwn3LU</video:player_loc>
+      <video:duration>868</video:duration>
+      <video:publication_date>2026-11-28T00:27:45Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
     <loc>https://midgardhub.com/wow-forever/priest/shadow-priest-vs-warlock</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/c5Fqj6v2a8A/maxresdefault.jpg</video:thumbnail_loc>
@@ -154,6 +167,19 @@
       <video:player_loc>https://www.youtube.com/embed/NNVc9BQQCvQ</video:player_loc>
       <video:duration>539</video:duration>
       <video:publication_date>2026-11-24T23:10:53Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://midgardhub.com/wow-forever/priest/level-55-disc-priest-gear-talents</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lBuGkBSrtlA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Disc Priest Gear and Talents at Level 55 in WoW Forever (Why I Level as Shadow)</video:title>
+      <video:description>Level 55 Discipline Priest checkpoint in World of Warcraft: Forever (WoW Forever): Ryan Geldun shows his full gear, his Discipline 34/5/7 talents, the one talent change he would make, and why he now levels as Shadow with dual spec. His gear is built on healing and damage items, so one set works for both open-world questing and dungeon healing. Recorded in November 2026.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/lBuGkBSrtlA</video:player_loc>
+      <video:duration>561</video:duration>
+      <video:publication_date>2026-11-29T12:44:20Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
     </video:video>
