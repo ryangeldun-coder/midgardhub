@@ -120,6 +120,19 @@
     </video:video>
   </url>
   <url>
+    <loc>https://midgardhub.com/wow-forever/priest/healing-scholomance-disc-priest</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/MFEl4-19wUE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Disc Priest Healing in Scholomance in WoW Forever (Healer Guide)</video:title>
+      <video:description>Disc Priest healing in Scholomance in World of Warcraft: Forever (WoW Forever): Ryan Geldun heals Scholomance as a level 58 Discipline Priest and walks through every dangerous room and boss from the healer's point of view. His main point: in Scholomance the trash is harder than the bosses. Mana burners, fears, stamina debuffs, knockbacks into the pits and big pulls are what wipe groups. Shadow Protection on everyone, dispels on the tank and a tank kept above 90% health are what keep you alive. Recorded in December 2026.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/MFEl4-19wUE</video:player_loc>
+      <video:duration>434</video:duration>
+      <video:publication_date>2026-12-03T11:37:41Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
     <loc>https://midgardhub.com/wow-forever/priest/shadow-priest-vs-warlock</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/c5Fqj6v2a8A/maxresdefault.jpg</video:thumbnail_loc>
