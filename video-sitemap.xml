@@ -146,6 +146,19 @@
     </video:video>
   </url>
   <url>
+    <loc>https://midgardhub.com/wow-forever/priest/priest-raid-healing-ubrs-holy-disc</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wQiNwwsLxKk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Holy/Disc Priest Raid Healing in WoW Forever (UBRS at Level 60)</video:title>
+      <video:description>Can a Holy/Discipline hybrid Priest heal a raid in World of Warcraft: Forever (WoW Forever)? Yes. Ryan Geldun healed two runs of Upper Blackrock Spire (UBRS), a 10-player raid, with a level 60 Priest: 21 points in Discipline and 30 in Holy. It was not hard, even while spamming Flash Heal, and his healing was about level with a Priest running the Prayer of Mending build. Recorded in December 2026, before the Hyjal raid.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wQiNwwsLxKk</video:player_loc>
+      <video:duration>137</video:duration>
+      <video:publication_date>2026-12-06T21:06:58Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
     <loc>https://midgardhub.com/wow-forever/priest/shadow-priest-vs-warlock</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/c5Fqj6v2a8A/maxresdefault.jpg</video:thumbnail_loc>
@@ -206,6 +219,19 @@
       <video:player_loc>https://www.youtube.com/embed/lBuGkBSrtlA</video:player_loc>
       <video:duration>561</video:duration>
       <video:publication_date>2026-11-29T12:44:20Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://midgardhub.com/wow-forever/priest/holy-or-disc-priest-level-60-healing-build</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PHK2vRkTaS8/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Holy or Disc Priest? Level 60 Healing Build in WoW Forever (21/30 Hybrid)</video:title>
+      <video:description>Holy or Disc Priest in World of Warcraft: Forever (WoW Forever)? Ryan Geldun respecs his level 60 Priest from Discipline to a Holy/Discipline hybrid healing build: 30 points in Holy, 21 in Discipline, 0 in Shadow. He explains why he skipped Prayer of Mending and kept Penance, which Holy talents made the difference, and how healing Scholomance felt compared with full Discipline: easier, never out of mana, but more boring. Recorded in December 2026, before the first raids.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PHK2vRkTaS8</video:player_loc>
+      <video:duration>283</video:duration>
+      <video:publication_date>2026-12-05T15:15:11Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
     </video:video>

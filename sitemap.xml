@@ -266,7 +266,7 @@
 </url>
 <url>
 <loc>https://midgardhub.com/wow-forever/priest</loc>
-<lastmod>2026-12-04T22:45:07.000Z</lastmod>
+<lastmod>2026-12-06T21:06:58.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -331,6 +331,12 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://midgardhub.com/wow-forever/priest/priest-raid-healing-ubrs-holy-disc</loc>
+<lastmod>2026-12-06T21:06:58.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://midgardhub.com/wow-forever/priest/shadow-priest-vs-warlock</loc>
 <lastmod>2026-11-15T09:30:16.000Z</lastmod>
 <changefreq>monthly</changefreq>
@@ -357,6 +363,12 @@
 <url>
 <loc>https://midgardhub.com/wow-forever/priest/level-55-disc-priest-gear-talents</loc>
 <lastmod>2026-11-29T12:44:20.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://midgardhub.com/wow-forever/priest/holy-or-disc-priest-level-60-healing-build</loc>
+<lastmod>2026-12-05T15:15:11.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
