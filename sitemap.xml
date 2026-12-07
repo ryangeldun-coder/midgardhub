@@ -266,7 +266,7 @@
 </url>
 <url>
 <loc>https://midgardhub.com/wow-forever/priest</loc>
-<lastmod>2026-12-06T21:06:58.000Z</lastmod>
+<lastmod>2026-12-07T11:27:24.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -369,6 +369,12 @@
 <url>
 <loc>https://midgardhub.com/wow-forever/priest/holy-or-disc-priest-level-60-healing-build</loc>
 <lastmod>2026-12-05T15:15:11.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://midgardhub.com/wow-forever/priest/shadow-priest-buff-mind-flay-shadow-weaving</loc>
+<lastmod>2026-12-07T11:27:24.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

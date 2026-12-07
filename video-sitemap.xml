@@ -237,6 +237,19 @@
     </video:video>
   </url>
   <url>
+    <loc>https://midgardhub.com/wow-forever/priest/shadow-priest-buff-mind-flay-shadow-weaving</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/cO0Ienhjtrk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Shadow Priest Buff in WoW Forever: Improved Mind Flay 35% and Shadow Weaving 3% (December 2026)</video:title>
+      <video:description>How big is the Shadow Priest buff in World of Warcraft: Forever (WoW Forever)? Bigger than Blizzard's notes say. Ryan Geldun tested it on December 7, 2026: Improved Mind Flay at rank 2/2 now makes each Mind Flay tick deal 35% more damage than the tick before it (Blizzard's notes listed 25%, it was 20%), and Shadow Weaving now adds 3% Shadow damage per stack, up to 15% at 5 stacks. The combat log confirms it: 212, 288, 388. Holy and Discipline Priests got no changes.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/cO0Ienhjtrk</video:player_loc>
+      <video:duration>236</video:duration>
+      <video:publication_date>2026-12-07T11:27:24Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.youtube.com/@RyanGeldun">Ryan Geldun</video:uploader>
+    </video:video>
+  </url>
+  <url>
     <loc>https://midgardhub.com/wow-forever/priest/solo-elite-quests</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/IclpAUTSEzw/maxresdefault.jpg</video:thumbnail_loc>
