@@ -266,7 +266,7 @@
 </url>
 <url>
 <loc>https://midgardhub.com/wow-forever/priest</loc>
-<lastmod>2026-12-16T22:15:51.000Z</lastmod>
+<lastmod>2026-12-17T21:45:41.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -387,6 +387,12 @@
 <url>
 <loc>https://midgardhub.com/wow-forever/priest/disc-priest-buff-power-word-shield-penance</loc>
 <lastmod>2026-12-16T22:15:51.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://midgardhub.com/wow-forever/priest/disc-vs-holy-priest-prayer-of-mending-build</loc>
+<lastmod>2026-12-17T21:45:41.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
